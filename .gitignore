@@ -28,6 +28,12 @@ yarn-error.log*
 # local env files
 .env*.local
 
+# service account key (if you store it as a file)
+google-service-account.json
+
+# custom server build
+.server-build/
+
 # vercel
 .vercel
 
